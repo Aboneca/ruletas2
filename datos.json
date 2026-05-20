@@ -1,0 +1,35 @@
+{
+  "equipos": [
+    {
+      "id": "eq_1778786906234",
+      "nombre": "Esclavas",
+      "alumnos": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "id": "eq_1778786927036",
+      "nombre": "Brewster",
+      "alumnos": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "eq_1778786934221",
+      "nombre": "Asuncion Rincon",
+      "alumnos": [
+        "g",
+        "h",
+        "j",
+        "p"
+      ]
+    }
+  ],
+  "puntuaciones": []
+}

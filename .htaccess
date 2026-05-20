@@ -1,0 +1,5 @@
+Options -Indexes
+RewriteEngine On
+
+# Redirige /api/datos a api.php (GET y POST)
+RewriteRule ^api/datos$ api.php [L]
